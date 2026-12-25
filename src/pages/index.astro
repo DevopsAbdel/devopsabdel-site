@@ -5,6 +5,8 @@ import { getLangFromUrl, localizePath, useTranslations } from '../i18n/utils';
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
+const tagline = ['DevOps', 'IT Infrastructure', 'Automation', 'Accounting-tech'];
+
 const facts = [
   { title: t('home.background.title'), body: t('home.background.body') },
   { title: t('home.stack.title'), body: t('home.stack.body') },
@@ -13,28 +15,38 @@ const facts = [
 ---
 
 <Base>
-  <section>
-    <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">{t('home.title')}</h1>
-    <p class="mt-4 text-lg text-slate-700 dark:text-slate-300">{t('home.intro')}</p>
+  <section aria-labelledby="hero-title">
+    <p class="font-mono text-sm text-muted" dir="ltr">$ whoami</p>
+    <h1 id="hero-title" class="mt-2 text-4xl font-bold tracking-tight sm:text-5xl" dir="ltr">{t('site.name')}</h1>
+    <p class="mt-4 text-lg" dir="ltr">
+      {
+        tagline.map((item, i) => (
+          <>
+            {i > 0 && <span class="px-2 text-accent" aria-hidden="true">·</span>}
+            <span>{item}</span>
+          </>
+        ))
+      }
+    </p>
+    <p class="mt-2 text-muted">{t('home.location')}</p>
+    <p class="mt-8">
+      <a
+        href={localizePath(lang, '/projects/')}
+        class="inline-block rounded-lg bg-accent px-4 py-2 text-sm font-medium text-bg hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+      >
+        {t('home.cta')}
+      </a>
+    </p>
   </section>
 
-  <dl class="mt-10 grid gap-6">
+  <dl class="mt-12 grid gap-6 border-t border-surface pt-8">
     {
       facts.map((fact) => (
         <div>
-          <dt class="text-sm font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">{fact.title}</dt>
+          <dt class="text-sm font-semibold uppercase tracking-wide text-muted">{fact.title}</dt>
           <dd class="mt-1">{fact.body}</dd>
         </div>
       ))
     }
   </dl>
-
-  <p class="mt-10">
-    <a
-      href={localizePath(lang, '/projects/')}
-      class="inline-block rounded-lg bg-slate-900 px-4 py-2 text-sm font-medium text-white hover:bg-slate-700 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
-    >
-      {t('home.cta')}
-    </a>
-  </p>
 </Base>

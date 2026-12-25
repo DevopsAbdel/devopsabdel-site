@@ -1,5 +1,6 @@
 ---
 import LangSwitch from './LangSwitch.astro';
+import SharkMark from './SharkMark.astro';
 import { getLangFromUrl, localizePath, stripLang, useTranslations } from '../i18n/utils';
 
 const lang = getLangFromUrl(Astro.url);
@@ -13,8 +14,11 @@ const items = [
 ];
 ---
 
-<header class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 py-5 dark:border-slate-800">
-  <a href={localizePath(lang, '/')} class="text-lg font-semibold tracking-tight">{t('site.name')}</a>
+<header class="flex flex-wrap items-center justify-between gap-4 border-b border-surface py-5">
+  <a href={localizePath(lang, '/')} class="flex items-center gap-2 text-lg font-semibold tracking-tight" dir="ltr">
+    <SharkMark class="h-7 w-7 text-logo" />
+    <span>{t('site.name')}</span>
+  </a>
   <nav aria-label={t('nav.label')}>
     <ul class="flex flex-wrap items-center gap-4 text-sm">
       {
@@ -23,7 +27,7 @@ const items = [
             <a
               href={localizePath(lang, item.path)}
               aria-current={current === item.path ? 'page' : undefined}
-              class="text-slate-600 hover:text-slate-900 aria-[current=page]:font-semibold aria-[current=page]:text-slate-900 dark:text-slate-400 dark:hover:text-white dark:aria-[current=page]:text-white"
+              class="text-muted hover:text-fg aria-[current=page]:font-semibold aria-[current=page]:text-fg"
             >
               {item.label}
             </a>

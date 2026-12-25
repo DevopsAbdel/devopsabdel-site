@@ -27,6 +27,8 @@ const xDefault = new URL(localizePath(defaultLang, basePath), site).href;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#22272E" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -35,7 +37,7 @@ const xDefault = new URL(localizePath(defaultLang, basePath), site).href;
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
   </head>
-  <body class="min-h-screen bg-white text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+  <body class="min-h-screen bg-bg text-fg antialiased">
     <div class="mx-auto flex min-h-screen max-w-3xl flex-col px-5">
       <Header />
       <main class="flex-1 py-10">

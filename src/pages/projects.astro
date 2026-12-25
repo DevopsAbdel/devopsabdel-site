@@ -10,7 +10,7 @@ const t = useTranslations(lang);
 
 <Base title={t('projects.title')}>
   <h1 class="text-3xl font-bold tracking-tight">{t('projects.title')}</h1>
-  <p class="mt-3 text-slate-700 dark:text-slate-300">{t('projects.intro')}</p>
+  <p class="mt-3 text-fg/90">{t('projects.intro')}</p>
   <div class="mt-8 grid gap-5">
     {projects.map((project) => <ProjectCard project={project} />)}
   </div>

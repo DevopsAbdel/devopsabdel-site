@@ -1,0 +1,16 @@
+---
+/*
+ * PLACEHOLDER: the flat shark mark SVG has not been supplied yet.
+ * Replace the <path> below with the real mark (single path, fill="currentColor",
+ * viewBox 0 0 32 32). Colour comes from the parent via currentColor (text-logo).
+ */
+interface Props {
+  class?: string;
+}
+const { class: className = 'h-7 w-7' } = Astro.props;
+---
+
+<svg class={className} viewBox="0 0 32 32" fill="currentColor" aria-hidden="true" focusable="false" data-placeholder="shark-mark">
+  <!-- PLACEHOLDER shape: simple dorsal-fin silhouette, not the brand mark -->
+  <path d="M4 24c6-1 10-6 12-16 2 7 6 13 12 16H4z" />
+</svg>

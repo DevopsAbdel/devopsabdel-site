@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0f172a"/>
-  <text x="32" y="41" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#f8fafc">AR</text>
+  <!-- PLACEHOLDER mark until the shark SVG is supplied; colours per brand spec -->
+  <rect width="64" height="64" rx="14" fill="#22272E"/>
+  <path d="M10 46c11-2 18-11 22-30 4 13 11 24 22 30H10z" fill="#D0D7DE"/>
+  <rect x="10" y="50" width="44" height="3" rx="1.5" fill="#69BFA0"/>
 </svg>

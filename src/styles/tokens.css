@@ -1,0 +1,3 @@
+:root{--bg:#22272E;--surface:#2F363D;--text:#D0D7DE;--muted:#9AA4AE;--accent:#69BFA0;--logo:#D0D7DE;color-scheme:dark}
+[data-theme="light"]{--bg:#E6EAEF;--surface:#D0D7DE;--text:#2F363D;--muted:#57606A;--accent:#28735B;--logo:#2F363D;color-scheme:light}
+@media (prefers-contrast:more){:root{--bg:#0D1117;--text:#FFFFFF}[data-theme="light"]{--bg:#FFFFFF;--text:#0D1117}}

@@ -1,10 +1,23 @@
 @import "tailwindcss";
+@import "./tokens.css";
 
 @theme {
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
     Arial, "Noto Sans", "Noto Sans Arabic", "Geeza Pro", Tahoma, sans-serif;
 }
 
+/* Brand tokens (tokens.css) exposed as Tailwind colors: bg-bg, bg-surface, text-fg, text-muted, text-accent, border-surface */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-fg: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-logo: var(--logo);
+}
+
 html {
   font-family: var(--font-sans);
+  background-color: var(--bg);
+  color: var(--text);
 }

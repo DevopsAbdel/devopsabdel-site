@@ -17,7 +17,7 @@ const basePath = stripLang(Astro.url.pathname);
             hreflang={l}
             lang={l}
             aria-current={l === lang ? 'true' : undefined}
-            class="text-slate-500 hover:text-slate-900 aria-[current=true]:font-semibold aria-[current=true]:text-slate-900 dark:text-slate-400 dark:hover:text-white dark:aria-[current=true]:text-white"
+            class="text-muted hover:text-fg aria-[current=true]:font-semibold aria-[current=true]:text-fg"
           >
             {languages[l]}
           </a>

@@ -10,7 +10,7 @@ export const defaultLang: Lang = 'en';
 
 export const ui = {
   en: {
-    'site.name': 'Abdeljalil Rihana',
+    'site.name': 'Devops Abdel',
     'site.description':
       'Accountant turned developer in Casablanca, building automation and internal tools for accounting, operations and e-commerce teams.',
     'nav.home': 'Home',
@@ -23,7 +23,7 @@ export const ui = {
       'I am based in Casablanca. I build automation and internal tools for accounting, operations and e-commerce teams.',
     'home.background.title': 'Background',
     'home.background.body':
-      'Senior accountant (Moroccan CGNC/DGI). Master in Public Governance, Audit & Human Development.',
+      'Senior accountant (Moroccan CGNC/DGI).',
     'home.stack.title': 'Stack',
     'home.stack.body': 'PowerShell · TypeScript/React · PHP/Laravel + Filament · Astro',
     'home.languages.title': 'Languages',
@@ -39,10 +39,11 @@ export const ui = {
     'links.linkedin': 'LinkedIn',
     'links.email': 'Email',
     'links.soon': 'coming soon',
-    'footer.rights': 'Abdeljalil Rihana. Casablanca, Morocco.',
+    'footer.rights': 'Devops Abdel. Casablanca, Morocco.',
+    'home.location': 'Casablanca, Morocco',
   },
   fr: {
-    'site.name': 'Abdeljalil Rihana',
+    'site.name': 'Devops Abdel',
     'site.description':
       "Comptable devenu développeur à Casablanca. Je crée des outils d'automatisation et des outils internes pour les équipes comptabilité, opérations et e-commerce.",
     'nav.home': 'Accueil',
@@ -55,7 +56,7 @@ export const ui = {
       "Je suis basé à Casablanca. Je crée des outils d'automatisation et des outils internes pour les équipes comptabilité, opérations et e-commerce.",
     'home.background.title': 'Parcours',
     'home.background.body':
-      'Comptable senior (CGNC/DGI, Maroc). Master en Gouvernance publique, Audit et Développement humain.',
+      'Comptable senior (CGNC/DGI, Maroc).',
     'home.stack.title': 'Technologies',
     'home.stack.body': 'PowerShell · TypeScript/React · PHP/Laravel + Filament · Astro',
     'home.languages.title': 'Langues',
@@ -71,10 +72,11 @@ export const ui = {
     'links.linkedin': 'LinkedIn',
     'links.email': 'E-mail',
     'links.soon': 'bientôt disponible',
-    'footer.rights': 'Abdeljalil Rihana. Casablanca, Maroc.',
+    'footer.rights': 'Devops Abdel. Casablanca, Maroc.',
+    'home.location': 'Casablanca, Maroc',
   },
   ar: {
-    'site.name': 'عبد الجليل ريحانة',
+    'site.name': 'Devops Abdel',
     'site.description':
       'محاسب تحول إلى مطور في الدار البيضاء، أبني أدوات أتمتة وأدوات داخلية لفرق المحاسبة والعمليات والتجارة الإلكترونية.',
     'nav.home': 'الرئيسية',
@@ -87,7 +89,7 @@ export const ui = {
       'أقيم في الدار البيضاء. أبني أدوات أتمتة وأدوات داخلية لفرق المحاسبة والعمليات والتجارة الإلكترونية.',
     'home.background.title': 'المسار',
     'home.background.body':
-      'محاسب أول وفق المدونة العامة للتطبيع المحاسبي والمديرية العامة للضرائب بالمغرب. ماستر في الحكامة العمومية والتدقيق والتنمية البشرية.',
+      'محاسب أول وفق المدونة العامة للتطبيع المحاسبي والمديرية العامة للضرائب بالمغرب.',
     'home.stack.title': 'التقنيات',
     'home.stack.body': 'PowerShell · TypeScript/React · PHP/Laravel + Filament · Astro',
     'home.languages.title': 'اللغات',
@@ -103,7 +105,8 @@ export const ui = {
     'links.linkedin': 'LinkedIn',
     'links.email': 'البريد الإلكتروني',
     'links.soon': 'قريبا',
-    'footer.rights': 'عبد الجليل ريحانة. الدار البيضاء، المغرب.',
+    'footer.rights': 'Devops Abdel. الدار البيضاء، المغرب.',
+    'home.location': 'الدار البيضاء، المغرب',
   },
 } as const;
 
