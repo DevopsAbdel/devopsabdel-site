@@ -1,0 +1,23 @@
+---
+import type { Project } from '../data/projects';
+import { getLangFromUrl, useTranslations } from '../i18n/utils';
+
+interface Props {
+  project: Project;
+}
+
+const { project } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+---
+
+<article class="rounded-xl border border-slate-200 p-5 dark:border-slate-800">
+  <h2 class="text-lg font-semibold">{project.name}</h2>
+  <p class="mt-2 text-slate-700 dark:text-slate-300">{project.description[lang]}</p>
+  <p class="mt-3 text-sm text-slate-500 dark:text-slate-400">
+    {t('projects.stack')}: <span dir="ltr">{project.stack}</span>
+  </p>
+  <p class="mt-3 text-sm">
+    <a href={project.url} class="underline underline-offset-4 hover:no-underline">{t('projects.source')}</a>
+  </p>
+</article>

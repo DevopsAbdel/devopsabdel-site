@@ -1,0 +1,8 @@
+---
+import Page from '../links.astro';
+import { otherLangPaths } from '../../i18n/utils';
+
+export const getStaticPaths = () => otherLangPaths();
+---
+
+<Page />

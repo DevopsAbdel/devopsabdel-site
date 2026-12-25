@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import { getLangFromUrl, localizePath, useTranslations } from '../i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+const facts = [
+  { title: t('home.background.title'), body: t('home.background.body') },
+  { title: t('home.stack.title'), body: t('home.stack.body') },
+  { title: t('home.languages.title'), body: t('home.languages.body') },
+];
+---
+
+<Base>
+  <section>
+    <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">{t('home.title')}</h1>
+    <p class="mt-4 text-lg text-slate-700 dark:text-slate-300">{t('home.intro')}</p>
+  </section>
+
+  <dl class="mt-10 grid gap-6">
+    {
+      facts.map((fact) => (
+        <div>
+          <dt class="text-sm font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">{fact.title}</dt>
+          <dd class="mt-1">{fact.body}</dd>
+        </div>
+      ))
+    }
+  </dl>
+
+  <p class="mt-10">
+    <a
+      href={localizePath(lang, '/projects/')}
+      class="inline-block rounded-lg bg-slate-900 px-4 py-2 text-sm font-medium text-white hover:bg-slate-700 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
+    >
+      {t('home.cta')}
+    </a>
+  </p>
+</Base>

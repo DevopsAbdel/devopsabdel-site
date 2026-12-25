@@ -1,0 +1,21 @@
+---
+import { links } from '../data/links';
+import { getLangFromUrl, useTranslations } from '../i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+---
+
+<ul class="divide-y divide-slate-200 rounded-xl border border-slate-200 dark:divide-slate-800 dark:border-slate-800">
+  {
+    links.map((link) => (
+      <li class="flex flex-wrap items-baseline justify-between gap-2 p-4">
+        <span class="font-medium">{t(link.labelKey)}</span>
+        <span class="text-slate-600 dark:text-slate-400">
+          {link.value && <span dir="ltr">{link.value} </span>}
+          {link.href && !link.comingSoon ? <a href={link.href}>{link.href}</a> : <span>({t('links.soon')})</span>}
+        </span>
+      </li>
+    ))
+  }
+</ul>
